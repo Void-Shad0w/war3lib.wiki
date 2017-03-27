@@ -1,4 +1,3 @@
-
                                                                                                           Timer详解 
 
 一、什么是Timer 
@@ -11,9 +10,9 @@
 二、Timer的使用       
         timer的定义为 
 
-jass:  Copy code
+<code>jass:  Copy code
 native TimerStart   takes timer whichTimer, real timeout, boolean periodic, code handlerFunc returns nothing
-
+<code>
         调用方式为 
 call  TimerStart (计时器，时间间隔，是否循环，函数) 
 
